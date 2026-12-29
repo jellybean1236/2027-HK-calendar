@@ -1,0 +1,3425 @@
+{
+  "2026-12-26": {
+    "date": "2026-12-26",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": {
+      "label": "First weekday after Christmas",
+      "type": "hk_holiday"
+    }
+  },
+  "2026-12-27": {
+    "date": "2026-12-27",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2026-12-28": {
+    "date": "2026-12-28",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2026-12-29": {
+    "date": "2026-12-29",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2026-12-30": {
+    "date": "2026-12-30",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2026-12-31": {
+    "date": "2026-12-31",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-01-01": {
+    "date": "2027-01-01",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": {
+      "label": "New Year's Day",
+      "type": "hk_holiday"
+    }
+  },
+  "2027-01-02": {
+    "date": "2027-01-02",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-01-03": {
+    "date": "2027-01-03",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-01-04": {
+    "date": "2027-01-04",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-01-05": {
+    "date": "2027-01-05",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-01-06": {
+    "date": "2027-01-06",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-01-07": {
+    "date": "2027-01-07",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-01-08": {
+    "date": "2027-01-08",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-01-09": {
+    "date": "2027-01-09",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-01-10": {
+    "date": "2027-01-10",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-01-11": {
+    "date": "2027-01-11",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-01-12": {
+    "date": "2027-01-12",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-01-13": {
+    "date": "2027-01-13",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-01-14": {
+    "date": "2027-01-14",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": {
+      "label": "Maghe Sankranti",
+      "type": "np_holiday"
+    }
+  },
+  "2027-01-15": {
+    "date": "2027-01-15",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-01-16": {
+    "date": "2027-01-16",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-01-17": {
+    "date": "2027-01-17",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-01-18": {
+    "date": "2027-01-18",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-01-19": {
+    "date": "2027-01-19",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-01-20": {
+    "date": "2027-01-20",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-01-21": {
+    "date": "2027-01-21",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-01-22": {
+    "date": "2027-01-22",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-01-23": {
+    "date": "2027-01-23",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-01-24": {
+    "date": "2027-01-24",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-01-25": {
+    "date": "2027-01-25",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-01-26": {
+    "date": "2027-01-26",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-01-27": {
+    "date": "2027-01-27",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-01-28": {
+    "date": "2027-01-28",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-01-29": {
+    "date": "2027-01-29",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-01-30": {
+    "date": "2027-01-30",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-01-31": {
+    "date": "2027-01-31",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-02-01": {
+    "date": "2027-02-01",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-02-02": {
+    "date": "2027-02-02",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-02-03": {
+    "date": "2027-02-03",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-02-04": {
+    "date": "2027-02-04",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-02-05": {
+    "date": "2027-02-05",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-02-06": {
+    "date": "2027-02-06",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": {
+      "label": "Lunar New Year's Day",
+      "type": "hk_holiday"
+    }
+  },
+  "2027-02-07": {
+    "date": "2027-02-07",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-02-08": {
+    "date": "2027-02-08",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": {
+      "label": "Third Day of Lunar New Year",
+      "type": "hk_holiday"
+    }
+  },
+  "2027-02-09": {
+    "date": "2027-02-09",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": {
+      "label": "Fourth Day of Lunar New Year",
+      "type": "hk_holiday"
+    }
+  },
+  "2027-02-10": {
+    "date": "2027-02-10",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-02-11": {
+    "date": "2027-02-11",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-02-12": {
+    "date": "2027-02-12",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-02-13": {
+    "date": "2027-02-13",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-02-14": {
+    "date": "2027-02-14",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": {
+      "label": "Valentine's Day",
+      "type": "milestone"
+    }
+  },
+  "2027-02-15": {
+    "date": "2027-02-15",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-02-16": {
+    "date": "2027-02-16",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-02-17": {
+    "date": "2027-02-17",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-02-18": {
+    "date": "2027-02-18",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-02-19": {
+    "date": "2027-02-19",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-02-20": {
+    "date": "2027-02-20",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-02-21": {
+    "date": "2027-02-21",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-02-22": {
+    "date": "2027-02-22",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-02-23": {
+    "date": "2027-02-23",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-02-24": {
+    "date": "2027-02-24",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-02-25": {
+    "date": "2027-02-25",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-02-26": {
+    "date": "2027-02-26",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-02-27": {
+    "date": "2027-02-27",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-02-28": {
+    "date": "2027-02-28",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-03-01": {
+    "date": "2027-03-01",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-03-02": {
+    "date": "2027-03-02",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-03-03": {
+    "date": "2027-03-03",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-03-04": {
+    "date": "2027-03-04",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-03-05": {
+    "date": "2027-03-05",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-03-06": {
+    "date": "2027-03-06",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": {
+      "label": "Maha Shivaratri",
+      "type": "np_holiday"
+    }
+  },
+  "2027-03-07": {
+    "date": "2027-03-07",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-03-08": {
+    "date": "2027-03-08",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-03-09": {
+    "date": "2027-03-09",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-03-10": {
+    "date": "2027-03-10",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-03-11": {
+    "date": "2027-03-11",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-03-12": {
+    "date": "2027-03-12",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-03-13": {
+    "date": "2027-03-13",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-03-14": {
+    "date": "2027-03-14",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-03-15": {
+    "date": "2027-03-15",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-03-16": {
+    "date": "2027-03-16",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-03-17": {
+    "date": "2027-03-17",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-03-18": {
+    "date": "2027-03-18",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-03-19": {
+    "date": "2027-03-19",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-03-20": {
+    "date": "2027-03-20",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-03-21": {
+    "date": "2027-03-21",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-03-22": {
+    "date": "2027-03-22",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": {
+      "label": "Fagu Purnima (Holi)",
+      "type": "np_holiday"
+    }
+  },
+  "2027-03-23": {
+    "date": "2027-03-23",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-03-24": {
+    "date": "2027-03-24",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-03-25": {
+    "date": "2027-03-25",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-03-26": {
+    "date": "2027-03-26",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": {
+      "label": "Good Friday",
+      "type": "hk_holiday"
+    }
+  },
+  "2027-03-27": {
+    "date": "2027-03-27",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": {
+      "label": "Day following Good Friday",
+      "type": "hk_holiday"
+    }
+  },
+  "2027-03-28": {
+    "date": "2027-03-28",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-03-29": {
+    "date": "2027-03-29",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": {
+      "label": "Easter Monday",
+      "type": "hk_holiday"
+    }
+  },
+  "2027-03-30": {
+    "date": "2027-03-30",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-03-31": {
+    "date": "2027-03-31",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-04-01": {
+    "date": "2027-04-01",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-04-02": {
+    "date": "2027-04-02",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-04-03": {
+    "date": "2027-04-03",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-04-04": {
+    "date": "2027-04-04",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-04-05": {
+    "date": "2027-04-05",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": {
+      "label": "Ching Ming Festival",
+      "type": "hk_holiday"
+    }
+  },
+  "2027-04-06": {
+    "date": "2027-04-06",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-04-07": {
+    "date": "2027-04-07",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-04-08": {
+    "date": "2027-04-08",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-04-09": {
+    "date": "2027-04-09",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-04-10": {
+    "date": "2027-04-10",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-04-11": {
+    "date": "2027-04-11",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-04-12": {
+    "date": "2027-04-12",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-04-13": {
+    "date": "2027-04-13",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-04-14": {
+    "date": "2027-04-14",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": {
+      "label": "Nepali New Year 2084",
+      "type": "np_holiday"
+    }
+  },
+  "2027-04-15": {
+    "date": "2027-04-15",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-04-16": {
+    "date": "2027-04-16",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-04-17": {
+    "date": "2027-04-17",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-04-18": {
+    "date": "2027-04-18",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-04-19": {
+    "date": "2027-04-19",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-04-20": {
+    "date": "2027-04-20",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-04-21": {
+    "date": "2027-04-21",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-04-22": {
+    "date": "2027-04-22",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-04-23": {
+    "date": "2027-04-23",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-04-24": {
+    "date": "2027-04-24",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-04-25": {
+    "date": "2027-04-25",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-04-26": {
+    "date": "2027-04-26",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-04-27": {
+    "date": "2027-04-27",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-04-28": {
+    "date": "2027-04-28",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-04-29": {
+    "date": "2027-04-29",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-04-30": {
+    "date": "2027-04-30",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-05-01": {
+    "date": "2027-05-01",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": {
+      "label": "Labour Day",
+      "type": "hk_holiday"
+    }
+  },
+  "2027-05-02": {
+    "date": "2027-05-02",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-05-03": {
+    "date": "2027-05-03",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-05-04": {
+    "date": "2027-05-04",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-05-05": {
+    "date": "2027-05-05",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-05-06": {
+    "date": "2027-05-06",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-05-07": {
+    "date": "2027-05-07",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-05-08": {
+    "date": "2027-05-08",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-05-09": {
+    "date": "2027-05-09",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-05-10": {
+    "date": "2027-05-10",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-05-11": {
+    "date": "2027-05-11",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-05-12": {
+    "date": "2027-05-12",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-05-13": {
+    "date": "2027-05-13",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": {
+      "label": "Buddha's Birthday",
+      "type": "hk_holiday"
+    }
+  },
+  "2027-05-14": {
+    "date": "2027-05-14",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-05-15": {
+    "date": "2027-05-15",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-05-16": {
+    "date": "2027-05-16",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-05-17": {
+    "date": "2027-05-17",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-05-18": {
+    "date": "2027-05-18",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-05-19": {
+    "date": "2027-05-19",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-05-20": {
+    "date": "2027-05-20",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": {
+      "label": "Buddha Jayanti",
+      "type": "np_holiday"
+    }
+  },
+  "2027-05-21": {
+    "date": "2027-05-21",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-05-22": {
+    "date": "2027-05-22",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-05-23": {
+    "date": "2027-05-23",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-05-24": {
+    "date": "2027-05-24",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-05-25": {
+    "date": "2027-05-25",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-05-26": {
+    "date": "2027-05-26",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-05-27": {
+    "date": "2027-05-27",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-05-28": {
+    "date": "2027-05-28",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-05-29": {
+    "date": "2027-05-29",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-05-30": {
+    "date": "2027-05-30",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-05-31": {
+    "date": "2027-05-31",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-06-01": {
+    "date": "2027-06-01",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-06-02": {
+    "date": "2027-06-02",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-06-03": {
+    "date": "2027-06-03",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-06-04": {
+    "date": "2027-06-04",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-06-05": {
+    "date": "2027-06-05",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-06-06": {
+    "date": "2027-06-06",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-06-07": {
+    "date": "2027-06-07",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-06-08": {
+    "date": "2027-06-08",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-06-09": {
+    "date": "2027-06-09",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": {
+      "label": "Tuen Ng Festival",
+      "type": "hk_holiday"
+    }
+  },
+  "2027-06-10": {
+    "date": "2027-06-10",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-06-11": {
+    "date": "2027-06-11",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-06-12": {
+    "date": "2027-06-12",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-06-13": {
+    "date": "2027-06-13",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-06-14": {
+    "date": "2027-06-14",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-06-15": {
+    "date": "2027-06-15",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-06-16": {
+    "date": "2027-06-16",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-06-17": {
+    "date": "2027-06-17",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-06-18": {
+    "date": "2027-06-18",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-06-19": {
+    "date": "2027-06-19",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-06-20": {
+    "date": "2027-06-20",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-06-21": {
+    "date": "2027-06-21",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-06-22": {
+    "date": "2027-06-22",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-06-23": {
+    "date": "2027-06-23",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-06-24": {
+    "date": "2027-06-24",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-06-25": {
+    "date": "2027-06-25",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-06-26": {
+    "date": "2027-06-26",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-06-27": {
+    "date": "2027-06-27",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-06-28": {
+    "date": "2027-06-28",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-06-29": {
+    "date": "2027-06-29",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-06-30": {
+    "date": "2027-06-30",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-07-01": {
+    "date": "2027-07-01",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": {
+      "label": "HKSAR Establishment Day",
+      "type": "hk_holiday"
+    }
+  },
+  "2027-07-02": {
+    "date": "2027-07-02",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-07-03": {
+    "date": "2027-07-03",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-07-04": {
+    "date": "2027-07-04",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-07-05": {
+    "date": "2027-07-05",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-07-06": {
+    "date": "2027-07-06",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-07-07": {
+    "date": "2027-07-07",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-07-08": {
+    "date": "2027-07-08",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-07-09": {
+    "date": "2027-07-09",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-07-10": {
+    "date": "2027-07-10",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-07-11": {
+    "date": "2027-07-11",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-07-12": {
+    "date": "2027-07-12",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-07-13": {
+    "date": "2027-07-13",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-07-14": {
+    "date": "2027-07-14",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-07-15": {
+    "date": "2027-07-15",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-07-16": {
+    "date": "2027-07-16",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-07-17": {
+    "date": "2027-07-17",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-07-18": {
+    "date": "2027-07-18",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-07-19": {
+    "date": "2027-07-19",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-07-20": {
+    "date": "2027-07-20",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-07-21": {
+    "date": "2027-07-21",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-07-22": {
+    "date": "2027-07-22",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-07-23": {
+    "date": "2027-07-23",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-07-24": {
+    "date": "2027-07-24",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-07-25": {
+    "date": "2027-07-25",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-07-26": {
+    "date": "2027-07-26",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-07-27": {
+    "date": "2027-07-27",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-07-28": {
+    "date": "2027-07-28",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-07-29": {
+    "date": "2027-07-29",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-07-30": {
+    "date": "2027-07-30",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-07-31": {
+    "date": "2027-07-31",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-08-01": {
+    "date": "2027-08-01",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-08-02": {
+    "date": "2027-08-02",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-08-03": {
+    "date": "2027-08-03",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-08-04": {
+    "date": "2027-08-04",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-08-05": {
+    "date": "2027-08-05",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-08-06": {
+    "date": "2027-08-06",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-08-07": {
+    "date": "2027-08-07",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-08-08": {
+    "date": "2027-08-08",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-08-09": {
+    "date": "2027-08-09",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-08-10": {
+    "date": "2027-08-10",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-08-11": {
+    "date": "2027-08-11",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-08-12": {
+    "date": "2027-08-12",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-08-13": {
+    "date": "2027-08-13",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-08-14": {
+    "date": "2027-08-14",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-08-15": {
+    "date": "2027-08-15",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-08-16": {
+    "date": "2027-08-16",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-08-17": {
+    "date": "2027-08-17",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-08-18": {
+    "date": "2027-08-18",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-08-19": {
+    "date": "2027-08-19",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-08-20": {
+    "date": "2027-08-20",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-08-21": {
+    "date": "2027-08-21",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-08-22": {
+    "date": "2027-08-22",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-08-23": {
+    "date": "2027-08-23",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-08-24": {
+    "date": "2027-08-24",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-08-25": {
+    "date": "2027-08-25",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-08-26": {
+    "date": "2027-08-26",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-08-27": {
+    "date": "2027-08-27",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-08-28": {
+    "date": "2027-08-28",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-08-29": {
+    "date": "2027-08-29",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-08-30": {
+    "date": "2027-08-30",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-08-31": {
+    "date": "2027-08-31",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-09-01": {
+    "date": "2027-09-01",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-09-02": {
+    "date": "2027-09-02",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-09-03": {
+    "date": "2027-09-03",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-09-04": {
+    "date": "2027-09-04",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-09-05": {
+    "date": "2027-09-05",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-09-06": {
+    "date": "2027-09-06",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-09-07": {
+    "date": "2027-09-07",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-09-08": {
+    "date": "2027-09-08",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-09-09": {
+    "date": "2027-09-09",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-09-10": {
+    "date": "2027-09-10",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-09-11": {
+    "date": "2027-09-11",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-09-12": {
+    "date": "2027-09-12",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-09-13": {
+    "date": "2027-09-13",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-09-14": {
+    "date": "2027-09-14",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-09-15": {
+    "date": "2027-09-15",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-09-16": {
+    "date": "2027-09-16",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": {
+      "label": "Day following Mid-Autumn Festival",
+      "type": "hk_holiday"
+    }
+  },
+  "2027-09-17": {
+    "date": "2027-09-17",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-09-18": {
+    "date": "2027-09-18",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-09-19": {
+    "date": "2027-09-19",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-09-20": {
+    "date": "2027-09-20",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-09-21": {
+    "date": "2027-09-21",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-09-22": {
+    "date": "2027-09-22",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-09-23": {
+    "date": "2027-09-23",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-09-24": {
+    "date": "2027-09-24",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-09-25": {
+    "date": "2027-09-25",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-09-26": {
+    "date": "2027-09-26",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-09-27": {
+    "date": "2027-09-27",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-09-28": {
+    "date": "2027-09-28",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-09-29": {
+    "date": "2027-09-29",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-09-30": {
+    "date": "2027-09-30",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-10-01": {
+    "date": "2027-10-01",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": {
+      "label": "National Day",
+      "type": "hk_holiday"
+    }
+  },
+  "2027-10-02": {
+    "date": "2027-10-02",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-10-03": {
+    "date": "2027-10-03",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-10-04": {
+    "date": "2027-10-04",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-10-05": {
+    "date": "2027-10-05",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-10-06": {
+    "date": "2027-10-06",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-10-07": {
+    "date": "2027-10-07",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-10-08": {
+    "date": "2027-10-08",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-10-09": {
+    "date": "2027-10-09",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": {
+      "label": "Chung Yeung Festival",
+      "type": "hk_holiday"
+    }
+  },
+  "2027-10-10": {
+    "date": "2027-10-10",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": {
+      "label": "Vijaya Dashami (Dashain)",
+      "type": "np_holiday"
+    }
+  },
+  "2027-10-11": {
+    "date": "2027-10-11",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-10-12": {
+    "date": "2027-10-12",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-10-13": {
+    "date": "2027-10-13",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-10-14": {
+    "date": "2027-10-14",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": {
+      "label": "Shree's Birthday ❤️",
+      "type": "birthday"
+    }
+  },
+  "2027-10-15": {
+    "date": "2027-10-15",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-10-16": {
+    "date": "2027-10-16",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-10-17": {
+    "date": "2027-10-17",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-10-18": {
+    "date": "2027-10-18",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-10-19": {
+    "date": "2027-10-19",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-10-20": {
+    "date": "2027-10-20",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-10-21": {
+    "date": "2027-10-21",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-10-22": {
+    "date": "2027-10-22",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-10-23": {
+    "date": "2027-10-23",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-10-24": {
+    "date": "2027-10-24",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-10-25": {
+    "date": "2027-10-25",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-10-26": {
+    "date": "2027-10-26",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-10-27": {
+    "date": "2027-10-27",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-10-28": {
+    "date": "2027-10-28",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-10-29": {
+    "date": "2027-10-29",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": {
+      "label": "Laxmi Puja (Tihar)",
+      "type": "np_holiday"
+    }
+  },
+  "2027-10-30": {
+    "date": "2027-10-30",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-10-31": {
+    "date": "2027-10-31",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": {
+      "label": "Bhai Tika (Tihar)",
+      "type": "np_holiday"
+    }
+  },
+  "2027-11-01": {
+    "date": "2027-11-01",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-11-02": {
+    "date": "2027-11-02",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-11-03": {
+    "date": "2027-11-03",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-11-04": {
+    "date": "2027-11-04",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-11-05": {
+    "date": "2027-11-05",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-11-06": {
+    "date": "2027-11-06",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-11-07": {
+    "date": "2027-11-07",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-11-08": {
+    "date": "2027-11-08",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-11-09": {
+    "date": "2027-11-09",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-11-10": {
+    "date": "2027-11-10",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-11-11": {
+    "date": "2027-11-11",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-11-12": {
+    "date": "2027-11-12",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-11-13": {
+    "date": "2027-11-13",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-11-14": {
+    "date": "2027-11-14",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-11-15": {
+    "date": "2027-11-15",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-11-16": {
+    "date": "2027-11-16",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-11-17": {
+    "date": "2027-11-17",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-11-18": {
+    "date": "2027-11-18",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-11-19": {
+    "date": "2027-11-19",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-11-20": {
+    "date": "2027-11-20",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-11-21": {
+    "date": "2027-11-21",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-11-22": {
+    "date": "2027-11-22",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-11-23": {
+    "date": "2027-11-23",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-11-24": {
+    "date": "2027-11-24",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-11-25": {
+    "date": "2027-11-25",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-11-26": {
+    "date": "2027-11-26",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-11-27": {
+    "date": "2027-11-27",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-11-28": {
+    "date": "2027-11-28",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-11-29": {
+    "date": "2027-11-29",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-11-30": {
+    "date": "2027-11-30",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-12-01": {
+    "date": "2027-12-01",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-12-02": {
+    "date": "2027-12-02",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-12-03": {
+    "date": "2027-12-03",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-12-04": {
+    "date": "2027-12-04",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-12-05": {
+    "date": "2027-12-05",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-12-06": {
+    "date": "2027-12-06",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-12-07": {
+    "date": "2027-12-07",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-12-08": {
+    "date": "2027-12-08",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-12-09": {
+    "date": "2027-12-09",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-12-10": {
+    "date": "2027-12-10",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-12-11": {
+    "date": "2027-12-11",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-12-12": {
+    "date": "2027-12-12",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-12-13": {
+    "date": "2027-12-13",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-12-14": {
+    "date": "2027-12-14",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-12-15": {
+    "date": "2027-12-15",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-12-16": {
+    "date": "2027-12-16",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-12-17": {
+    "date": "2027-12-17",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-12-18": {
+    "date": "2027-12-18",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-12-19": {
+    "date": "2027-12-19",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-12-20": {
+    "date": "2027-12-20",
+    "en": "Stillness is where clarity begins.",
+    "zh": "靜下來，清晰才會開始。",
+    "author": "Daily Wisdom",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-12-21": {
+    "date": "2027-12-21",
+    "en": "Pain + Reflection = Progress.",
+    "zh": "痛苦＋反思＝進步。",
+    "author": "Ray Dalio",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-12-22": {
+    "date": "2027-12-22",
+    "en": "Every mountain top is within reach if you just keep climbing.",
+    "zh": "只要你持續攀登，每座山頂都觸手可及。",
+    "author": "Barry Finlay",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": null
+  },
+  "2027-12-23": {
+    "date": "2027-12-23",
+    "en": "The best way to predict the future is to create it.",
+    "zh": "預測未來最好的方式，就是親自創造它。",
+    "author": "Peter Drucker",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-12-24": {
+    "date": "2027-12-24",
+    "en": "Small steps every day add up to big results.",
+    "zh": "每天的小步累積，終將成就巨大的成果。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-12-25": {
+    "date": "2027-12-25",
+    "en": "Where there is love, there is life.",
+    "zh": "有愛的地方，就有生命。",
+    "author": "Mahatma Gandhi",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": {
+      "label": "Christmas Day",
+      "type": "hk_holiday"
+    }
+  },
+  "2027-12-26": {
+    "date": "2027-12-26",
+    "en": "Peace comes from within. Do not seek it without.",
+    "zh": "平靜來自內心，無須向外追尋。",
+    "author": "Buddha",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  },
+  "2027-12-27": {
+    "date": "2027-12-27",
+    "en": "Discipline is choosing between what you want now and what you want most.",
+    "zh": "自律是在「此刻想要的」與「最想要的」之間做出選擇。",
+    "author": "Abraham Lincoln",
+    "region": "Canada",
+    "region_zh": "加拿大・落基山脈",
+    "milestone": {
+      "label": "First weekday after Christmas",
+      "type": "hk_holiday"
+    }
+  },
+  "2027-12-28": {
+    "date": "2027-12-28",
+    "en": "A calm mind brings inner strength and self-confidence.",
+    "zh": "平靜的心帶來內在力量與自信。",
+    "author": "Dalai Lama",
+    "region": "Italy",
+    "region_zh": "義大利・五漁村海岸",
+    "milestone": null
+  },
+  "2027-12-29": {
+    "date": "2027-12-29",
+    "en": "Focus on progress, not perfection.",
+    "zh": "專注於進步，而非完美。",
+    "author": "Daily Wisdom",
+    "region": "North America",
+    "region_zh": "北美・優勝美地",
+    "milestone": null
+  },
+  "2027-12-30": {
+    "date": "2027-12-30",
+    "en": "Turn your wounds into wisdom.",
+    "zh": "把傷痛化為智慧。",
+    "author": "Oprah Winfrey",
+    "region": "Hong Kong",
+    "region_zh": "香港・維港與大嶼山",
+    "milestone": null
+  },
+  "2027-12-31": {
+    "date": "2027-12-31",
+    "en": "Collect moments, not things.",
+    "zh": "收藏片刻風景，而非執著物件。",
+    "author": "Daily Wisdom",
+    "region": "Nepal",
+    "region_zh": "尼泊爾・安納布爾納",
+    "milestone": null
+  }
+}

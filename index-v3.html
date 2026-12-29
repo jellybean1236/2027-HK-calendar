@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hilee 2027 Daily Quote Calendar</title>
+  <style>
+    :root {
+      --glass-bg: rgba(14, 20, 28, 0.58);
+      --glass-border: rgba(255, 255, 255, 0.22);
+      --text-main: #f7f9fc;
+      --text-muted: rgba(247, 249, 252, 0.78);
+      --accent: #f3c677;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang HK", "Noto Sans TC", sans-serif;
+      color: var(--text-main);
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background-color: #0c121a;
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      transition: background-image 0.4s ease-in-out;
+    }
+    .card {
+      width: min(760px, 100%);
+      background: var(--glass-bg);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--glass-border);
+      border-radius: 28px;
+      padding: 36px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+    .date-pill {
+      font-size: 0.95rem;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .quote-zh {
+      font-size: clamp(1.65rem, 3.6vw, 2.4rem);
+      font-weight: 700;
+      line-height: 1.35;
+      margin-bottom: 12px;
+    }
+    .quote-en {
+      font-size: clamp(1.05rem, 2vw, 1.3rem);
+      line-height: 1.5;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+    .author {
+      font-size: 0.95rem;
+      color: var(--accent);
+      margin-bottom: 20px;
+    }
+    .milestone {
+      display: inline-block;
+      padding: 8px 14px;
+      border-radius: 12px;
+      background: rgba(243, 198, 119, 0.18);
+      border: 1px solid rgba(243, 198, 119, 0.45);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    input[type="date"], button {
+      font: inherit;
+      border-radius: 12px;
+      border: 1px solid var(--glass-border);
+      background: rgba(255, 255, 255, 0.12);
+      color: var(--text-main);
+      padding: 10px 14px;
+      cursor: pointer;
+    }
+    button:hover { background: rgba(255, 255, 255, 0.22); }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="top-bar">
+      <div class="date-pill" id="dateLabel">Loading...</div>
+    </div>
+    <h1 class="quote-zh" id="quoteZh">載入中…</h1>
+    <p class="quote-en" id="quoteEn"></p>
+    <div class="author" id="quoteAuthor"></div>
+    <div class="milestone" id="milestoneBox" hidden></div>
+    <div class="controls">
+      <button type="button" id="prevBtn">← Prev</button>
+      <input type="date" id="datePicker" min="2026-12-26" max="2027-12-31" />
+      <button type="button" id="nextBtn">Next →</button>
+      <button type="button" id="todayBtn">Today</button>
+    </div>
+  </main>
+  <script>
+    const JSON_URL = "https://raw.githubusercontent.com/jellybean1236/2027-HK-calendar/main/quotes_2027-v2.json";
+
+    // Scenic photos sourced from the 5 regions (no manual toggle, no top badge)
+    const REGION_BACKGROUNDS = {
+      "Hong Kong": "https://images.unsplash.com/photo-1506970845246-18f21d533b20?auto=format&fit=crop&w=1920&q=80",
+      "Nepal": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1920&q=80",
+      "Italy": "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1920&q=80",
+      "Canada": "https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=1920&q=80",
+      "North America": "https://images.unsplash.com/photo-1426604966848-d7adac402bff?auto=format&fit=crop&w=1920&q=80"
+    };
+    const FALLBACK_BG = "assets/scenic_collage_5_regions.jpg";
+
+    let DATA = {};
+    const picker = document.getElementById("datePicker");
+
+    function formatHKDate(d = new Date()) {
+      const parts = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Asia/Hong_Kong",
+        year: "numeric", month: "2-digit", day: "2-digit"
+      }).formatToParts(d);
+      const map = Object.fromEntries(parts.map(p => [p.type, p.value]));
+      return `${map.year}-${map.month}-${map.day}`;
+    }
+
+    function applyBackground(region) {
+      const imgUrl = REGION_BACKGROUNDS[region] || FALLBACK_BG;
+      document.body.style.backgroundImage =
+        `linear-gradient(180deg, rgba(10, 15, 22, 0.45), rgba(10, 15, 22, 0.68)), url("${imgUrl}")`;
+    }
+
+    function render(key) {
+      const item = DATA[key] || DATA["2027-01-01"];
+      if (!item) return;
+      picker.value = item.date;
+      document.getElementById("dateLabel").textContent = item.date;
+      document.getElementById("quoteZh").textContent = item.zh || "";
+      document.getElementById("quoteEn").textContent = item.en || "";
+      document.getElementById("quoteAuthor").textContent = item.author ? `— ${item.author}` : "";
+      applyBackground(item.region);
+      const mBox = document.getElementById("milestoneBox");
+      if (item.milestone && item.milestone.label) {
+        mBox.hidden = false;
+        mBox.textContent = `✦ ${item.milestone.label}`;
+      } else {
+        mBox.hidden = true;
+      }
+    }
+
+    function shiftDay(delta) {
+      const base = new Date(`${picker.value || formatHKDate()}T00:00:00Z`);
+      base.setUTCDate(base.getUTCDate() + delta);
+      const key = base.toISOString().slice(0, 10);
+      if (DATA[key]) render(key);
+    }
+
+    document.getElementById("prevBtn").addEventListener("click", () => shiftDay(-1));
+    document.getElementById("nextBtn").addEventListener("click", () => shiftDay(1));
+    document.getElementById("todayBtn").addEventListener("click", () => render(formatHKDate()));
+    picker.addEventListener("change", () => { if (DATA[picker.value]) render(picker.value); });
+
+    fetch(JSON_URL, { cache: "no-store" })
+      .then(r => r.json())
+      .then(json => {
+        DATA = json;
+        const today = formatHKDate();
+        render(DATA[today] ? today : "2027-01-01");
+      })
+      .catch(() => {
+        document.getElementById("quoteZh").textContent = "無法載入語錄資料";
+        applyBackground();
+      });
+  </script>
+</body>
+</html>
